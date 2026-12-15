@@ -1,20 +1,37 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Subtitle Intensive Reader
 
-# Run and deploy your AI Studio app
+一个用于字幕精读的本地 Web 应用。导入音视频和 SRT/VTT 字幕后，可以在播放、跳转、循环跟读和不同布局之间切换，适合语言学习、听写和字幕精读。
 
-This contains everything you need to run your app locally.
+## 功能
 
-View your app in AI Studio: https://ai.studio/apps/4d4a7dc5-9905-433d-8d6a-035436c36dfe
+- 导入本地音频或视频文件
+- 导入 `.srt` / `.vtt` 字幕文件
+- 字幕列表点击跳转播放位置
+- 阅读模式与精读循环模式
+- 主视图与文本视图两种布局
+- 支持拖拽调整主视图媒体区域宽度
+- 文本视图下支持拖动迷你视频窗口
+- 支持字幕与翻译分别模糊，便于先听写或先理解再核对
+- 播放、暂停、上一句、下一句等键盘快捷操作
 
-## Run Locally
+## 字幕与翻译模糊
 
-**Prerequisites:**  Node.js
+底部控制栏提供“模糊 / 字幕 / 翻译”两个开关。
 
+- “字幕”默认对应每条字幕的第一行
+- “翻译”默认对应每条字幕的第二行及之后内容
+- 如果字幕只有单行，开启“字幕”模糊会隐藏这一行
+- 鼠标悬停到模糊文本上可以临时查看原文
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 开发
+
+```bash
+npm install
+npm run dev
+```
+
+## 构建
+
+```bash
+npm run build
+```
